@@ -6,3 +6,6 @@ matplotlib
 atlasopenmagic
 jupyter
 pytest
+ipykernel
+requests
+aiohttp
